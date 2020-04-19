@@ -268,7 +268,6 @@ Berikut adalah Hasil Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/79315887-d01c6880-7f2d-11ea-85c2-bcf187d0599a.png)
 
-![image](https://user-images.githubusercontent.com/62322069/79316015-f5a97200-7f2d-11ea-847d-18673f48f997.png)
 
 
 MENDISTRIBUSIKAN APLIKASI KE WEBSITE
@@ -283,9 +282,6 @@ MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 
 4. Lalu, akses melalui browser dengan mengetikkan localhost/buku-alamat
 
-berikut adalah hasilnya :
-
-![image](https://user-images.githubusercontent.com/62322069/79316664-d3fcba80-7f2e-11ea-9ceb-d2240f732db8.png)
 
 
 
